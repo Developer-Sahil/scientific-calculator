@@ -242,9 +242,9 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## Author
 
-Your Name - [your.email@example.com](mailto:your.email@example.com)
+Your Name - [Sahil Sharma](https://developer-sahil.github.io/Kingfando_hub/)
 
-Project Link: [https://github.com/yourusername/scientific-calculator](https://github.com/yourusername/scientific-calculator)
+Project Link: [https://github.com/Developer-Sahil/scientific-calculator](https://github.com/Developer-Sahil/scientific-calculator)
 
 ## Acknowledgments
 
